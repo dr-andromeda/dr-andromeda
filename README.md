@@ -18,7 +18,7 @@ languages; the fourth puts the same optimization ideas inside a real product.
 | **[fantasy-laliga-assistant](https://github.com/dr-andromeda/fantasy-laliga-assistant)** | Decision-support tool for LaLiga Fantasy: a points predictor, exact and QUBO-based (via qubo-forge) transfer optimizers, a walk-forward backtest, and two live data providers behind one adapter interface | Python · Pydantic · Typer · pytest · mypy --strict · CI |
 | **[thesis code](https://github.com/dr-andromeda/Theoretical-Practical-Study-Fundamentals-and-Implementation-of-Quantum-Algorithms)** | Framework benchmarking (Qiskit / Cirq / PennyLane), Grover's search over MongoDB, QAOA portfolio optimization | Python · Qiskit |
 
-**Currently:** open to work — software engineering and R&D roles. Based in Spain; remote and hybrid welcome. I spent
+**Currently:** open to work — software engineering and R&D roles. Based in Spain, open to relocation; remote and hybrid welcome. I spent
 2024–25 on exchange at Ritsumeikan University in Osaka.
 
 - **Spoken:** Spanish (native) · English (C1, certified) · some Japanese
