@@ -1,8 +1,8 @@
 ### Hi, I'm Baltasar 👋
 
 Computer Engineering graduate (University of Jaén, 2026), software engineering track,
-with hands-on **R&D experience in quantum computing and combinatorial optimization**.
-I work on these **from the software side** — modelling hard problems as QUBO /
+with hands-on **R&D experience**. I work on **combinatorial optimization and
+quantum computing from the software side** — modelling hard problems as QUBO /
 Ising and building the tooling to solve and simulate them.
 
 My bachelor's thesis (graded 10/10) benchmarked quantum simulation frameworks and
@@ -18,8 +18,7 @@ languages; the fourth puts the same optimization ideas inside a real product.
 | **[fantasy-laliga-assistant](https://github.com/dr-andromeda/fantasy-laliga-assistant)** | Decision-support tool for LaLiga Fantasy: a points predictor, exact and QUBO-based (via qubo-forge) transfer optimizers, a walk-forward backtest, and two live data providers behind one adapter interface | Python · Pydantic · Typer · pytest · mypy --strict · CI |
 | **[thesis code](https://github.com/dr-andromeda/Theoretical-Practical-Study-Fundamentals-and-Implementation-of-Quantum-Algorithms)** | Framework benchmarking (Qiskit / Cirq / PennyLane), Grover's search over MongoDB, QAOA portfolio optimization | Python · Qiskit |
 
-**Currently:** open to work — software engineering and R&D roles in optimization,
-quantum computing or data. Based in Spain; remote and hybrid welcome. I spent
+**Currently:** open to work — software engineering and R&D roles. Based in Spain; remote and hybrid welcome. I spent
 2024–25 on exchange at Ritsumeikan University in Osaka.
 
 - **Spoken:** Spanish (native) · English (C1, certified) · some Japanese
