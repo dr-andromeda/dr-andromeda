@@ -24,4 +24,4 @@ languages; the fourth puts the same optimization ideas inside a real product.
 - **Spoken:** Spanish (native) · English (C1, certified) · some Japanese
 - **Code:** Java · Python · C++ · C · SQL · MATLAB
 
-[LinkedIn](https://www.linkedin.com/in/baltahurjim) &nbsp;·&nbsp; baltahurtado16@gmail.com
+[Website](https://dr-andromeda.github.io) &nbsp;·&nbsp; [CV](https://dr-andromeda.github.io/Baltasar-Hurtado-CV.pdf) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/baltahurjim) &nbsp;·&nbsp; baltahurtado16@gmail.com
